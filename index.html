@@ -3,64 +3,118 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>PERCEPTA | Arquitectura de Percepción</title>
+    <title>PERCEPTA | Agencia de Branding y Arquitectura de Percepción en Puerto Rico</title>
     <meta
       name="description"
-      content="PERCEPTA diseña cómo una marca es percibida: estrategia, dirección visual y sistemas de presencia premium."
+      content="PERCEPTA diseña percepción, posicionamiento y valor de marca para empresas que necesitan elevar cómo el mercado las entiende, recuerda y elige."
     >
-    <meta name="theme-color" content="#06071A">
+    <meta name="theme-color" content="#06060a">
     <meta name="color-scheme" content="dark">
-    <meta property="og:title" content="PERCEPTA | Diseñamos Percepción">
+    <link rel="canonical" href="https://perceptapr.github.io/percepta-website/">
+
+    <meta property="og:site_name" content="PERCEPTA">
+    <meta property="og:title" content="PERCEPTA | Agencia de Branding y Arquitectura de Percepción">
     <meta
       property="og:description"
-      content="No vendes lo que haces. Vendes cómo te perciben."
+      content="PERCEPTA diseña percepción, posicionamiento y valor de marca para empresas que necesitan elevar cómo el mercado las entiende, recuerda y elige."
     >
     <meta property="og:type" content="website">
-    <meta property="og:image" content="assets/img/percepta-avatar.png">
+    <meta property="og:url" content="https://perceptapr.github.io/percepta-website/">
+    <meta property="og:locale" content="es_PR">
+    <meta property="og:image" content="https://perceptapr.github.io/percepta-website/assets/img/percepta-avatar.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PERCEPTA | Agencia de Branding y Arquitectura de Percepción">
+    <meta
+      name="twitter:description"
+      content="PERCEPTA diseña percepción, posicionamiento y valor de marca para empresas que necesitan elevar cómo el mercado las entiende, recuerda y elige."
+    >
+    <meta name="twitter:image" content="https://perceptapr.github.io/percepta-website/assets/img/percepta-avatar.png">
+
     <link rel="icon" href="assets/img/percepta-avatar.png">
     <link rel="stylesheet" href="styles.css">
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "PERCEPTA",
+        "url": "https://perceptapr.github.io/percepta-website/",
+        "logo": "https://perceptapr.github.io/percepta-website/assets/img/percepta-lockup-frost.png",
+        "image": "https://perceptapr.github.io/percepta-website/assets/img/percepta-avatar.png",
+        "description": "PERCEPTA diseña percepción, posicionamiento y valor de marca para empresas que necesitan elevar cómo el mercado las entiende, recuerda y elige.",
+        "slogan": "Diseñamos percepción.",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Puerto Rico"
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "Luis Zayas",
+          "jobTitle": "Fundador y Director Creativo"
+        },
+        "email": "percepta.pr.agency@gmail.com"
+      }
+    </script>
   </head>
   <body>
+    <div class="top-bar" aria-hidden="true"></div>
+
     <div class="site-shell">
       <header class="site-header" data-reveal>
-        <a class="brand" href="#top" aria-label="PERCEPTA inicio">
-          <img src="assets/img/percepta-lockup-frost.png" alt="PERCEPTA">
-        </a>
+        <div class="brand-block">
+          <a class="brand" href="#top" aria-label="PERCEPTA — inicio">
+            <img src="assets/img/percepta-lockup-frost.png" alt="PERCEPTA">
+          </a>
+          <p class="brand-tag">Diseñamos percepción.</p>
+        </div>
 
-        <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
           <span></span>
           <span></span>
         </button>
 
-        <nav class="site-nav" aria-label="Navegación principal">
+        <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
           <a href="#percepcion">Percepción</a>
           <a href="#framework">Framework</a>
+          <a href="#filosofia">Filosofía</a>
           <a href="#servicios">Servicios</a>
           <a href="#contacto">Contacto</a>
         </nav>
       </header>
 
       <main id="top">
-        <section class="hero section-grid">
+        <section class="hero section-grid" aria-label="Introducción">
           <div class="hero-copy" data-reveal>
             <p class="eyebrow">Arquitectura de Percepción™</p>
-            <h1>Diseñamos percepción para marcas que necesitan sentirse inevitables.</h1>
-            <p class="hero-line">No vendes lo que haces. Vendes cómo te perciben.</p>
+            <h1>Tu marca no compite por calidad.<br>Compite por percepción.</h1>
+            <p class="hero-line">Diseñamos cómo el mercado entiende, valora y recuerda tu marca.</p>
             <p class="hero-text">
-              PERCEPTA traduce estrategia, estética y dirección creativa en sistemas
-              que hacen que una marca se vea clara, valiosa y reconocible antes de
-              que el mercado pregunte por precio.
+              <strong>Diseñamos percepción</strong> no es un lema: es cómo PERCEPTA
+              construye claridad, deseo y autoridad para marcas que ya tienen valor
+              real, pero todavía no lo están comunicando al nivel que merecen.
             </p>
             <div class="hero-actions">
-              <a class="button primary" href="mailto:percepta.pr.agency@gmail.com?subject=Dirección%20de%20marca%20PERCEPTA">
-                Solicita una dirección de marca
+              <a
+                class="button primary"
+                href="mailto:percepta.pr.agency@gmail.com?subject=Solicitud%20de%20diagn%C3%B3stico%20%E2%80%94%20PERCEPTA"
+              >
+                Solicitar diagnóstico
               </a>
-              <a class="button secondary" href="#servicios">Ver servicios</a>
+              <a class="button secondary" href="#framework">Evaluar mi percepción</a>
             </div>
           </div>
 
-          <aside class="hero-panel" data-reveal>
-            <div class="signal-line"></div>
+          <aside class="hero-panel bracket" data-reveal>
+            <span class="corner corner--tl" aria-hidden="true"></span>
+            <span class="corner corner--br" aria-hidden="true"></span>
+            <div class="signal-line" aria-hidden="true"></div>
             <p class="panel-kicker">PERCEPTA</p>
             <p class="panel-statement">
               La percepción no se deja al azar. Se diagnostica, se diseña y se
@@ -111,62 +165,81 @@
             <h2>Seis fases para convertir valor real en percepción dominante.</h2>
           </div>
 
-          <div class="framework-grid">
-            <article class="step-card" data-reveal>
+          <div class="framework-grid" data-reveal>
+            <article class="step-card">
               <span>01</span>
               <h3>Diagnóstico</h3>
               <p>Auditoría de la percepción actual y de las brechas que reducen valor.</p>
             </article>
-            <article class="step-card" data-reveal>
+            <article class="step-card">
               <span>02</span>
               <h3>Arquitectura</h3>
               <p>Diseño de cómo la marca debe ser interpretada por su mercado.</p>
             </article>
-            <article class="step-card" data-reveal>
+            <article class="step-card">
               <span>03</span>
               <h3>Posicionamiento</h3>
               <p>Definición del lugar que la marca debe ocupar en la mente del cliente.</p>
             </article>
-            <article class="step-card" data-reveal>
+            <article class="step-card">
               <span>04</span>
               <h3>Dirección Visual</h3>
               <p>Sistema visual que ejecuta la percepción diseñada con consistencia.</p>
             </article>
-            <article class="step-card" data-reveal>
+            <article class="step-card">
               <span>05</span>
               <h3>Implementación</h3>
               <p>Despliegue en Instagram, propuestas, mensajes, perfil y puntos de contacto.</p>
             </article>
-            <article class="step-card" data-reveal>
+            <article class="step-card">
               <span>06</span>
               <h3>Percepción Dominante</h3>
               <p>La marca empieza a ocupar el lugar que fue diseñada para ocupar.</p>
             </article>
           </div>
+
+          <p class="framework-cta" data-reveal>
+            <a href="#contacto">Diseñar mi posicionamiento →</a>
+          </p>
         </section>
 
         <section class="founder-section section-grid" data-reveal>
-          <figure class="founder-portrait">
-            <img src="assets/img/zayas-founder-tattoo-under-ear.png" alt="Zayas, fundador de PERCEPTA">
-            <figcaption>Fundador y director estratégico</figcaption>
+          <figure class="founder-portrait bracket">
+            <span class="corner corner--tl" aria-hidden="true"></span>
+            <span class="corner corner--br" aria-hidden="true"></span>
+            <img
+              src="assets/img/zayas-founder-tattoo-under-ear.png"
+              alt="Luis Zayas, fundador y director creativo de PERCEPTA"
+            >
+            <figcaption>Luis Zayas · PERCEPTA</figcaption>
           </figure>
 
           <div class="founder-copy">
-            <p class="eyebrow">La visión detrás de PERCEPTA</p>
-            <h2>El criterio también comunica.</h2>
+            <p class="eyebrow">Dirección estratégica</p>
+            <h2>Luis Zayas</h2>
+            <p class="founder-role">Fundador y Director Creativo</p>
             <p>
               PERCEPTA nace de una observación simple: muchas marcas tienen valor
               real, pero no están siendo percibidas a la altura de lo que hacen.
-            </p>
-            <p>
-              Zayas dirige PERCEPTA como una firma de criterio estratégico y
-              dirección visual. Cada proyecto empieza con una pregunta: ¿qué debe
+              Luis dirige cada proyecto con una sola pregunta de fondo: ¿qué debe
               entender, sentir y asumir el mercado antes de comprar, escribir o
               confiar?
             </p>
             <p class="founder-line">
-              La respuesta no se decora. Se diseña.
+              “La percepción es el activo más infravalorado de una marca.”
             </p>
+          </div>
+        </section>
+
+        <section id="filosofia" class="philosophy-section">
+          <div class="philosophy-frame bracket" data-reveal>
+            <span class="corner corner--tl" aria-hidden="true"></span>
+            <span class="corner corner--br" aria-hidden="true"></span>
+            <div class="bar" aria-hidden="true"></div>
+            <h2>La percepción decide.</h2>
+            <p class="philosophy-lead">La mayoría de las marcas no fracasan porque sean malas.</p>
+            <p class="philosophy-lead">Fracasan porque el mercado nunca percibe el valor que realmente tienen.</p>
+            <p class="philosophy-highlight">PERCEPTA diseña esa percepción.</p>
           </div>
         </section>
 
@@ -177,9 +250,12 @@
           </div>
 
           <div class="services-list" data-reveal>
-            <div class="service-row">
-              <h3>PERCEPTA FIX</h3>
-              <p>Corrección estratégica de presencia digital, mensaje y estructura visual.</p>
+            <div class="service-row service-row--flagship">
+              <h3>PERCEPTA FIX™ <span class="badge">Metodología propia</span></h3>
+              <p>
+                Identifica dónde una marca pierde autoridad, deseo o claridad, y
+                corrige la percepción desde la estrategia — no desde la decoración.
+              </p>
             </div>
             <div class="service-row">
               <h3>Estrategia de marca</h3>
@@ -209,7 +285,7 @@
         </section>
 
         <section class="case-section clients-section" data-reveal>
-          <div>
+          <div class="section-heading">
             <p class="eyebrow">Clientes activos</p>
             <h2>Trabajo vivo, percepción en movimiento.</h2>
           </div>
@@ -218,32 +294,81 @@
             <article class="client-item">
               <h3>Migue Real</h3>
               <blockquote>“Música que se siente antes de entenderse.”</blockquote>
-              <p>Territorio: Real · Profundo · Inevitable</p>
+              <dl class="case-fields">
+                <div>
+                  <dt>Problema</dt>
+                  <dd>
+                    Un artista con sonido propio, pero sin un territorio de marca
+                    que lo hiciera reconocible antes de escucharlo.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Percepción inicial</dt>
+                  <dd>Talento real, presencia genérica: se percibía como uno más dentro de un feed saturado.</dd>
+                </div>
+                <div>
+                  <dt>Estrategia</dt>
+                  <dd>
+                    Construcción de un territorio narrativo — Real · Profundo ·
+                    Inevitable — sostenido en cada pieza visual y de contenido.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Resultado esperado</dt>
+                  <dd>Que el público perciba a Migue Real como una experiencia antes de escuchar la música, no después.</dd>
+                </div>
+              </dl>
             </article>
 
             <article class="client-item">
               <h3>Las Antojas PR</h3>
-              <blockquote>Food content con edición estratégica para elevar presencia.</blockquote>
-              <p>Case study partnership · Editaje creativo acreditado</p>
+              <blockquote>“Food content con edición estratégica para elevar presencia.”</blockquote>
+              <dl class="case-fields">
+                <div>
+                  <dt>Problema</dt>
+                  <dd>Producción de contenido sólida, sin una dirección editorial que la distinguiera del resto de la categoría.</dd>
+                </div>
+                <div>
+                  <dt>Percepción inicial</dt>
+                  <dd>Contenido más dentro del food content de Puerto Rico, no una voz reconocible.</dd>
+                </div>
+                <div>
+                  <dt>Estrategia</dt>
+                  <dd>Edición creativa acreditada, con criterio editorial propio aplicado a cada pieza.</dd>
+                </div>
+                <div>
+                  <dt>Resultado esperado</dt>
+                  <dd>Que la audiencia identifique el estilo antes de leer el nombre de la marca.</dd>
+                </div>
+              </dl>
             </article>
           </div>
         </section>
 
-        <section id="contacto" class="final-cta" data-reveal>
+        <section id="contacto" class="final-cta bracket" data-reveal>
+          <span class="corner corner--tl" aria-hidden="true"></span>
+          <span class="corner corner--br" aria-hidden="true"></span>
           <p class="eyebrow">Próxima etapa</p>
-          <h2>Si tu marca ya tiene valor, pero no se está percibiendo así, empecemos por ahí.</h2>
-          <a class="button primary" href="mailto:percepta.pr.agency@gmail.com?subject=Quiero%20empezar%20por%20la%20percepción">
-            Escribir a PERCEPTA
+          <h2>Solicita un diagnóstico inicial.</h2>
+          <p class="contact-lead">
+            Revisaremos cómo tu marca está siendo percibida hoy y te contactaremos
+            con los próximos pasos concretos para elevar su posicionamiento.
+          </p>
+          <a
+            class="button primary"
+            href="mailto:percepta.pr.agency@gmail.com?subject=Solicitud%20de%20diagn%C3%B3stico%20%E2%80%94%20PERCEPTA"
+          >
+            Solicitar diagnóstico
           </a>
         </section>
       </main>
 
       <footer class="site-footer">
-        <div>
+        <div class="footer-brand">
           <img src="assets/img/percepta-lockup-frost.png" alt="PERCEPTA">
-          <p>Arquitectura de Percepción™</p>
+          <p>Arquitectura de Percepción™ — Diseñamos percepción.</p>
         </div>
-        <div>
+        <div class="footer-meta">
           <p>Puerto Rico / Digital</p>
           <a href="mailto:percepta.pr.agency@gmail.com">percepta.pr.agency@gmail.com</a>
         </div>
