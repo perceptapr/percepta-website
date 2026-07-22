@@ -34,3 +34,39 @@ if ("IntersectionObserver" in window) {
 } else {
   revealItems.forEach((item) => item.classList.add("is-visible"));
 }
+
+const diagnosticForm = document.querySelector("#diagnostic-form");
+const interestField = document.querySelector("#lead-interest");
+const utmField = document.querySelector("#lead-utm");
+const formStatus = document.querySelector("#form-status");
+
+document.querySelectorAll("[data-interest]").forEach((link) => {
+  link.addEventListener("click", () => {
+    if (interestField) interestField.value = link.dataset.interest;
+  });
+});
+
+if (utmField) {
+  const params = new URLSearchParams(window.location.search);
+  const attribution = ["utm_source", "utm_medium", "utm_campaign", "utm_content"]
+    .map((key) => params.get(key))
+    .filter(Boolean)
+    .join(" | ");
+  utmField.value = attribution;
+}
+
+if (diagnosticForm && formStatus) {
+  diagnosticForm.addEventListener("submit", () => {
+    const submitButton = diagnosticForm.querySelector("button[type='submit']");
+    submitButton.disabled = true;
+    submitButton.textContent = "Enviando…";
+    formStatus.textContent = "Estamos registrando tu solicitud.";
+
+    window.setTimeout(() => {
+      diagnosticForm.reset();
+      submitButton.disabled = false;
+      submitButton.textContent = "Enviar solicitud";
+      formStatus.textContent = "Solicitud recibida. Revisa tu correo para confirmar la recepción.";
+    }, 1800);
+  });
+}

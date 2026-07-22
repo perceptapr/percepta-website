@@ -104,7 +104,8 @@
             <div class="hero-actions">
               <a
                 class="button primary"
-                href="mailto:percepta.pr.agency@gmail.com?subject=Solicitud%20de%20diagn%C3%B3stico%20%E2%80%94%20PERCEPTA"
+                href="#contacto"
+                data-interest="Diagnóstico inicial"
               >
                 Solicitar diagnóstico
               </a>
@@ -436,7 +437,8 @@
               </div>
               <a
                 class="button primary pricing-action"
-                href="mailto:percepta.pr.agency@gmail.com?subject=Setup%20Estrat%C3%A9gico%20%E2%80%94%20PERCEPTA"
+                href="#contacto"
+                data-interest="Setup Estratégico"
               >Solicitar Setup</a>
             </article>
 
@@ -470,7 +472,8 @@
               </div>
               <a
                 class="button secondary pricing-action"
-                href="mailto:percepta.pr.agency@gmail.com?subject=Direcci%C3%B3n%20Creativa%20Mensual%20%E2%80%94%20PERCEPTA"
+                href="#contacto"
+                data-interest="Dirección Creativa Mensual"
               >Evaluar compatibilidad</a>
             </article>
           </div>
@@ -500,21 +503,101 @@
           </div>
         </section>
 
-        <section id="contacto" class="final-cta bracket" data-reveal>
+        <section id="contacto" class="lead-section bracket" data-reveal>
           <span class="corner corner--tl" aria-hidden="true"></span>
           <span class="corner corner--br" aria-hidden="true"></span>
-          <p class="eyebrow">Próxima etapa</p>
-          <h2>Solicita un diagnóstico inicial.</h2>
-          <p class="contact-lead">
-            Revisaremos cómo tu marca está siendo percibida hoy y te contactaremos
-            con los próximos pasos concretos para elevar su posicionamiento.
-          </p>
-          <a
-            class="button primary"
-            href="mailto:percepta.pr.agency@gmail.com?subject=Solicitud%20de%20diagn%C3%B3stico%20%E2%80%94%20PERCEPTA"
+          <div class="lead-intro">
+            <p class="eyebrow">Próxima etapa</p>
+            <h2>Solicita una lectura inicial.</h2>
+            <p class="contact-lead">
+              Cuéntanos qué está ocurriendo con tu marca. Revisaremos la solicitud
+              y, si existe una brecha que PERCEPTA pueda resolver, te escribiremos
+              con el próximo paso.
+            </p>
+            <p class="lead-response-time">Respuesta dentro de dos días hábiles.</p>
+          </div>
+
+          <form
+            id="diagnostic-form"
+            class="diagnostic-form"
+            action="https://script.google.com/macros/s/AKfycbw12bLuSQsuCaXY00F6edFda-2yQBJWGypry5_1Igp1ySWdeHe6qMD8Zhz0MXCoHrGjeQ/exec"
+            method="post"
+            target="percepta-form-response"
           >
-            Solicitar diagnóstico
-          </a>
+            <input type="hidden" name="source" value="Website PERCEPTA">
+            <input type="hidden" name="utm" id="lead-utm" value="">
+
+            <div class="form-trap" aria-hidden="true">
+              <label for="company_site">No completar este campo</label>
+              <input id="company_site" name="company_site" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form-grid">
+              <label>
+                <span>Nombre completo</span>
+                <input name="name" type="text" autocomplete="name" maxlength="100" required>
+              </label>
+              <label>
+                <span>Correo electrónico</span>
+                <input name="email" type="email" autocomplete="email" maxlength="160" required>
+              </label>
+              <label>
+                <span>Marca o proyecto</span>
+                <input name="brand" type="text" maxlength="120" required>
+              </label>
+              <label>
+                <span>Website o perfil principal</span>
+                <input name="website" type="url" inputmode="url" placeholder="https://" maxlength="300" required>
+              </label>
+              <label>
+                <span>Qué te interesa</span>
+                <select name="interest" id="lead-interest" required>
+                  <option value="Diagnóstico inicial">Diagnóstico inicial</option>
+                  <option value="Setup Estratégico">Setup Estratégico</option>
+                  <option value="Dirección Creativa Mensual">Dirección Creativa Mensual</option>
+                </select>
+              </label>
+              <label>
+                <span>Momento actual</span>
+                <select name="timing" required>
+                  <option value="" selected disabled>Selecciona una opción</option>
+                  <option value="Lanzamiento o transición en 30 días">Lanzamiento o transición en 30 días</option>
+                  <option value="Proyecto activo en 1–3 meses">Proyecto activo en 1–3 meses</option>
+                  <option value="Necesidad activa sin fecha definida">Necesidad activa sin fecha definida</option>
+                  <option value="Solo estoy explorando">Solo estoy explorando</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              <span>¿Qué está pasando con tu marca que hace que esta conversación tenga sentido ahora?</span>
+              <textarea name="situation" rows="5" maxlength="1500" required></textarea>
+            </label>
+
+            <label>
+              <span>Si resolvemos esto bien, ¿qué cambia en los próximos seis meses?</span>
+              <textarea name="goal" rows="4" maxlength="1200" required></textarea>
+            </label>
+
+            <label>
+              <span>Inversión</span>
+              <select name="investment" required>
+                <option value="" selected disabled>Selecciona una opción</option>
+                <option value="Puedo considerar una inversión de $5,000">Puedo considerar una inversión de $5,000</option>
+                <option value="Necesito entender primero el alcance">Necesito entender primero el alcance</option>
+                <option value="No cuento con ese presupuesto ahora">No cuento con ese presupuesto ahora</option>
+              </select>
+            </label>
+
+            <label class="consent-row">
+              <input name="consent" type="checkbox" value="Sí" required>
+              <span>Acepto que PERCEPTA utilice esta información para evaluar y responder mi solicitud.</span>
+            </label>
+
+            <button class="button primary form-submit" type="submit">Enviar solicitud</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <iframe class="form-response-frame" name="percepta-form-response" title="Respuesta del formulario"></iframe>
         </section>
       </main>
 
